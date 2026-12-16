@@ -1,0 +1,9 @@
+build/
+cmake-build-*/
+lsm_data/
+test_lsm_data/
+test_wal_recovery/
+bench_lsm_data/
+*.db
+*.log
+.DS_Store
